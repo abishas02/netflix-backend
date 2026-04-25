@@ -9,7 +9,9 @@ const app = express();
 // Middleware
 app.use(cors({
   // Add your Render backend URL here once it is deployed
-  origin: ["http://localhost:5173", "https://netflix-frontend-one-delta.vercel.app/"],
+  origin: ["http://localhost:5173", 
+    "https://netflix-frontend-one-delta.vercel.app",
+    "https://netflix-frontend-q57jro2yf-abisha-ss-projects.vercel.app"],
   methods: ["GET", "POST"],
   credentials: true
 }));
